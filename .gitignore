@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+.venv
+venv/
+mamba/
+
+# IDE
+.vscode/
+.idea/
+
+# PyTorch
+*.pth
+*.pt
+
+# Third-party repos
+github_src/
+
+# OS
+Thumbs.db
+.DS_Store

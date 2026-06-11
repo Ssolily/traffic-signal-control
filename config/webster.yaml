@@ -1,0 +1,30 @@
+# Webster 配时参数
+webster:
+  sat_flow_rate: 1800  # veh/h/车道, 标准饱和流率
+  lost_time_per_phase: 4  # s, 每相位损失 (黄灯3s + 全红1s)
+  min_green: 15  # s
+  max_green: 120  # s 
+  min_cycle: 30  # s
+  max_cycle: 180  # s
+  num_lanes_per_approach: 3
+
+# PID 反馈参数
+pid:
+  kp: 0.3  # 比例系数
+  ki: 0.05  # 积分系数
+  kd: 0.1  # 微分系数
+  target_occupancy: 0.8  # 目标占用率
+  output_limits: [-10, 10]  # s, 修正限幅
+
+# 行人/非机动车优先
+pedestrian:
+  ped_threshold: 10  # 行人触发阈值
+  ebike_threshold: 8  # 非机动车触发阈值
+  min_ped_green: 15  # s
+  ped_green_ratio: 0.4
+  ebike_early_start: 3  # s
+
+# 相位控制
+phase:
+  yellow_time: 3  # s
+  all_red_time: 1  # s

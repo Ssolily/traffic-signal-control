@@ -1,0 +1,25 @@
+# DQN 训练参数
+dqn:
+  learning_rate: 0.0003
+  buffer_size: 50000
+  batch_size: 32
+  exploration_fraction: 0.1
+  exploration_initial_eps: 1.0
+  exploration_final_eps: 0.05
+  total_timesteps: 10000
+  eval_freq: 1000
+
+# 环境参数
+env:
+  num_directions: 4
+  num_lanes: 3
+  min_green: 15
+  max_green: 120
+  yellow_time: 3
+
+# 奖励权重
+reward_weights:
+  w_throughput: 1.0
+  w_delay: -0.5
+  w_ped: -0.3
+  w_emer: -1.0
